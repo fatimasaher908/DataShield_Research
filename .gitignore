@@ -1,0 +1,41 @@
+﻿# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environment variables & sensitive keys
+.env
+*.key
+*.pem
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Encryption keys
+aes_key.bin
+ascon_key.bin
+chacha_key.bin
+
+# Generated experiment outputs
+decrypted/
+decrypted_ascon/
+decrypted_ascon_improved/
+decrypted_chacha_improved/
+decrypted_improved/
+decrypted_lightweight_dataset/
+encrypted/
+encrypted_ascon/
+encrypted_ascon_improved/
+encrypted_chacha_improved/
+encrypted_improved/
+encrypted_lightweight_dataset/
+ascon_test_output/
